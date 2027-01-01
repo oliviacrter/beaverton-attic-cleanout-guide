@@ -1,0 +1,1 @@
+# beaverton-attic-cleanout-guide
